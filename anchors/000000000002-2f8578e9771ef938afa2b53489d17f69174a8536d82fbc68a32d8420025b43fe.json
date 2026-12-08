@@ -1,0 +1,12 @@
+{
+  "anchor": {
+    "anchored_at": "2026-12-08T03:16:38.647115+00:00",
+    "entry_count": 2,
+    "head_hash": "c4372b823eca39e0b0d0d6da495013fd3faa345cdd1fe4e4f15502b82c1765ad",
+    "scheme": "hmac-v1",
+    "snapshot_sha256": "2f8578e9771ef938afa2b53489d17f69174a8536d82fbc68a32d8420025b43fe",
+    "version": 1
+  },
+  "key_id": "cb85700a8ab5648a1c7c124911f15a3fd887d75fb206f3de8753a57b3f08a93f",
+  "signature": "194a0ab45fd3d828216df9118a1bb38aed277b4a0c56c99c3e2ebbeb361437c8"
+}
